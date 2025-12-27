@@ -1,0 +1,13 @@
+delta: true
+
+rolling:
+  enabled: true
+  windows: [5, 10]
+
+scaling:
+  enabled: true
+
+feature_selection:
+  enabled: true
+  threshold: median
+
